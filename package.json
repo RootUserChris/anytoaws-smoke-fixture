@@ -1,0 +1,8 @@
+{
+  "name": "anytoaws-smoke-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp -r src/* dist/"
+  }
+}
